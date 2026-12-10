@@ -1,10 +1,13 @@
 # ACCC FOI disclosure log archive
 
-245 disclosures. Source: <https://www.accc.gov.au/about-us/freedom-of-information/freedom-of-information-disclosure-log>
+248 disclosures. Source: <https://www.accc.gov.au/about-us/freedom-of-information/freedom-of-information-disclosure-log>
 
 | Post date | Disclosure | Description | Files |
 |---|---|---|---|
-| 2026-11-25 | [ACCC FOI Request 100471/2026-2027](<2026-2027/100471/>) | Keywords: NBN Co, 87B undertaking | 1 |
+| 2026-12-07 | [ACCC FOI Request 100498/2026-2027](<2026-2027/100498/>) | Documents relating to plans by airlines to start offering domestic flights within Australia. | 2 |
+| 2026-12-03 | [ACCC FOI Request 100481/2026-2027](<2026-2027/100481/>) | Keywords: ACCC v Olex Australia Pty Ltd [2017] FCA 222; Conclusions and Enforcement Assessments; Costs | 2 |
+| 2026-11-30 | [ACCC FOI Request 100484/2026-2027](<2026-2027/100484/>) | Keywords: final assessment document, Visa | 1 |
+| 2026-11-25 | [ACCC FOI Request 100471/2026-2027](<2026-2027/100471/>) | Keywords: NBN Co, 87B undertaking Note: Part of document 2 was transferred under s.16(3) of the FOI Act | 1 |
 | 2026-11-16 | [ACCC FOI Request 100474/2026-2027](<2026-2027/100474/>) | Correspondence from ACCC to Treasury in relation to Schedule 4 of the Treasury Laws Amendment (Strengthening Accountability for Tax Advis… | 1 |
 | 2026-10-20 | [ACCC FOI Request 100473/2026-2027](<2026-2027/100473/>) | Documents regarding Notification Waiver Determination | 21 |
 | 2026-10-12 | [ACCC FOI Request 100472/2026-2027](<2026-2027/100472/>) | Correspondence with Qantas | 2 |
