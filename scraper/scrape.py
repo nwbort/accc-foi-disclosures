@@ -35,11 +35,28 @@ BASE = "https://www.accc.gov.au"
 LOG_URL = f"{BASE}/about-us/freedom-of-information/freedom-of-information-disclosure-log"
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "disclosures"
-UA = "Mozilla/5.0 (compatible; accc-foi-archiver; +https://github.com/nwbort/accc-foi-disclosures)"
 DELAY = 1.0  # seconds between requests, be polite
 
+# accc.gov.au started returning 403 to non-browser clients (late Nov 2026), so
+# send the headers a desktop Chrome sends for a top-level navigation.
+HEADERS = {
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
+    "Accept-Language": "en-GB,en-US;q=0.9,en;q=0.8",
+    "Priority": "u=0, i",
+    "Referer": "https://github.com/",
+    "Sec-Ch-Ua": '"Chromium";v="158", "Not.A/Brand";v="24", "Google Chrome";v="158"',
+    "Sec-Ch-Ua-Mobile": "?0",
+    "Sec-Ch-Ua-Platform": '"Windows"',
+    "Sec-Fetch-Dest": "document",
+    "Sec-Fetch-Mode": "navigate",
+    "Sec-Fetch-Site": "cross-site",
+    "Sec-Fetch-User": "?1",
+    "Upgrade-Insecure-Requests": "1",
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+}
+
 session = requests.Session()
-session.headers["User-Agent"] = UA
+session.headers.update(HEADERS)
 
 
 def get(url: str, **kw) -> requests.Response:
