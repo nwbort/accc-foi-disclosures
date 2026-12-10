@@ -41,7 +41,11 @@ jobs:
       - name: Scrape and download new documents
         env:
           NTFY: ${{ secrets.NTFY }} # ntfy topic (or full URL) for merger notification/waiver disclosures
-        run: python scraper/scrape.py | tee scrape.log
+        # pipefail so a scraper crash (e.g. the site returning 403) fails the job
+        # instead of being masked by tee's exit status.
+        run: |
+          set -o pipefail
+          python scraper/scrape.py 2>&1 | tee scrape.log
 
       - name: Commit and push (one commit per year folder to keep pushes small)
         run: |
