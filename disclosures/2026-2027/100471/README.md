@@ -1,6 +1,6 @@
 # ACCC FOI Request 100471/2026-2027
 
-Keywords: NBN Co, 87B undertaking
+Keywords: NBN Co, 87B undertaking Note: Part of document 2 was transferred under s.16(3) of the FOI Act
 
 - **Post date:** 2026-11-25
 - **Date of access:** 2026-11-11
