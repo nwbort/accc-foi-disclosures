@@ -1,9 +1,10 @@
 # ACCC FOI disclosure log archive
 
-248 disclosures. Source: <https://www.accc.gov.au/about-us/freedom-of-information/freedom-of-information-disclosure-log>
+249 disclosures. Source: <https://www.accc.gov.au/about-us/freedom-of-information/freedom-of-information-disclosure-log>
 
 | Post date | Disclosure | Description | Files |
 |---|---|---|---|
+| 2026-12-11 | [ACCC FOI Request 100505/2026-2027](<2026-2027/100505/>) | Letter from the ACCC to Qantas | 1 |
 | 2026-12-07 | [ACCC FOI Request 100498/2026-2027](<2026-2027/100498/>) | Documents relating to plans by airlines to start offering domestic flights within Australia. | 2 |
 | 2026-12-03 | [ACCC FOI Request 100481/2026-2027](<2026-2027/100481/>) | Keywords: ACCC v Olex Australia Pty Ltd [2017] FCA 222; Conclusions and Enforcement Assessments; Costs | 2 |
 | 2026-11-30 | [ACCC FOI Request 100484/2026-2027](<2026-2027/100484/>) | Keywords: final assessment document, Visa | 1 |
