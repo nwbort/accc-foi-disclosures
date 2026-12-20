@@ -1,9 +1,10 @@
 # ACCC FOI disclosure log archive
 
-249 disclosures. Source: <https://www.accc.gov.au/about-us/freedom-of-information/freedom-of-information-disclosure-log>
+250 disclosures. Source: <https://www.accc.gov.au/about-us/freedom-of-information/freedom-of-information-disclosure-log>
 
 | Post date | Disclosure | Description | Files |
 |---|---|---|---|
+| 2026-12-15 | [ACCC FOI Request 100506/2026-2027](<2026-2027/100506/>) | Letters from Getty Images | 5 |
 | 2026-12-11 | [ACCC FOI Request 100505/2026-2027](<2026-2027/100505/>) | Letter from the ACCC to Qantas | 1 |
 | 2026-12-07 | [ACCC FOI Request 100498/2026-2027](<2026-2027/100498/>) | Documents relating to plans by airlines to start offering domestic flights within Australia. | 2 |
 | 2026-12-03 | [ACCC FOI Request 100481/2026-2027](<2026-2027/100481/>) | Keywords: ACCC v Olex Australia Pty Ltd [2017] FCA 222; Conclusions and Enforcement Assessments; Costs | 2 |
@@ -92,7 +93,7 @@
 | 2024-01-08 | [ACCC FOI Request 100104/2023-2024](<2023-2024/100104/>) | Documents relating to the Qantas Chairman’s Lounge. | 12 |
 | 2024-01-04 | [ACCC FOI Request 100125/2023-2024](<2023-2024/100125/>) | Style Guides/Brand Guides/Writing Guides currently used for the ACCC | 3 |
 | 2024-01-04 | [ACCC FOI Request 100115/2023-2024](<2023-2024/100115/>) | Documents prepared for Ms Cass-Gottlieb’s use (whether or not they were actually used) in a hearing before the Senate's Economics Committ… | 3 |
-| 2023-12-21 | [ACCC FOI Request 100112/2023-2024](<2023-2024/100112/>) | ‘The following documents regarding Certification Trade Mark 2042153: | 4 |
+| 2023-12-21 | [ACCC FOI Request 100112/2023-2024](<2023-2024/100112/>) _(removed from site)_ | ‘The following documents regarding Certification Trade Mark 2042153: | 4 |
 | 2023-12-21 | [ACCC FOI Request 100026/2022-2023](<2022-2023/100026/>) | Documents relating to the ACCC Airport monitoring report 2020-21 published on 6 June 2022 | 16 |
 | 2023-12-07 | [ACCC FOI Request 100108/2023-2024](<2023-2024/100108/>) | Correspondence sent by the ACCC to any Agency/Department of the Federal Government or any Minister in the Federal Government that informe… | 3 |
 | 2023-11-16 | [ACCC FOI Request 100105 - 2023-2024](<2023-2024/100105/>) | Correspondence between the ACCC and Epic Games regarding digital platforms regulation and Epic Games' litigation against Apple and Google… | 2 |

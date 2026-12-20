@@ -1,5 +1,16 @@
 [
   {
+    "title": "ACCC FOI Request 100506/2026-2027",
+    "description": "Letters from Getty Images",
+    "post_date": "2026-12-15",
+    "date_of_access": "2026-12-01",
+    "url": "https://www.accc.gov.au/about-us/freedom-of-information/freedom-of-information-disclosure-log/accc-foi-request-1005062026-2027",
+    "path": "disclosures/2026-2027/100506",
+    "first_seen": "2026-12-20",
+    "removed_from_site": null,
+    "file_count": 5
+  },
+  {
     "title": "ACCC FOI Request 100505/2026-2027",
     "description": "Letter from the ACCC to Qantas",
     "post_date": "2026-12-11",
@@ -975,7 +986,7 @@
     "url": "https://www.accc.gov.au/about-us/freedom-of-information/freedom-of-information-disclosure-log/accc-foi-request-1001122023-2024",
     "path": "disclosures/2023-2024/100112",
     "first_seen": "2026-11-16",
-    "removed_from_site": null,
+    "removed_from_site": "2026-12-20",
     "file_count": 4
   },
   {
