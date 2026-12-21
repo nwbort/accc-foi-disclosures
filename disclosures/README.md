@@ -93,7 +93,7 @@
 | 2024-01-08 | [ACCC FOI Request 100104/2023-2024](<2023-2024/100104/>) | Documents relating to the Qantas Chairman’s Lounge. | 12 |
 | 2024-01-04 | [ACCC FOI Request 100125/2023-2024](<2023-2024/100125/>) | Style Guides/Brand Guides/Writing Guides currently used for the ACCC | 3 |
 | 2024-01-04 | [ACCC FOI Request 100115/2023-2024](<2023-2024/100115/>) | Documents prepared for Ms Cass-Gottlieb’s use (whether or not they were actually used) in a hearing before the Senate's Economics Committ… | 3 |
-| 2023-12-21 | [ACCC FOI Request 100112/2023-2024](<2023-2024/100112/>) _(removed from site)_ | ‘The following documents regarding Certification Trade Mark 2042153: | 4 |
+| 2023-12-21 | [ACCC FOI Request 100112/2023-2024](<2023-2024/100112/>) | ‘The following documents regarding Certification Trade Mark 2042153: | 4 |
 | 2023-12-21 | [ACCC FOI Request 100026/2022-2023](<2022-2023/100026/>) | Documents relating to the ACCC Airport monitoring report 2020-21 published on 6 June 2022 | 16 |
 | 2023-12-07 | [ACCC FOI Request 100108/2023-2024](<2023-2024/100108/>) | Correspondence sent by the ACCC to any Agency/Department of the Federal Government or any Minister in the Federal Government that informe… | 3 |
 | 2023-11-16 | [ACCC FOI Request 100105 - 2023-2024](<2023-2024/100105/>) | Correspondence between the ACCC and Epic Games regarding digital platforms regulation and Epic Games' litigation against Apple and Google… | 2 |
